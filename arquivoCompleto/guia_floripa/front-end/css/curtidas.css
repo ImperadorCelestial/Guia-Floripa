@@ -1,0 +1,13 @@
+.h2-titulo {
+  font-size: 20px;
+}
+
+.mensagem-status a {
+  color: #00329d;
+}
+
+@media (min-width: 768px) {
+  .h2-titulo {
+    font-size: 22px;
+  }
+}

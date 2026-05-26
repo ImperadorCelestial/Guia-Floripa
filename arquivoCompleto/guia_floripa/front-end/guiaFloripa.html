@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Floripa</title>
+
+    <link rel="stylesheet" href="./css/guiaFloripa.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <section class="header-container-pai">
+            <div class="esquerda">
+                <img src="./img/icons/logo-icon-guia-floripa.png" alt="Icone Guia Floripa">
+            </div>
+
+            <div class="direita">
+                <div class="botao-usuario">
+
+                    <div class="conta">
+                        <a href="areaConta.html" data-admin-link data-admin-href="./areaConta.html" aria-label="Abrir area de conta">
+                            <img src="./img/icons/user-icon.png" alt="Icone usuario">
+                        </a>
+
+                        <div class="box-sair">
+                            <button type="button" data-sair>Sair</button>
+                        </div>
+                    </div>
+
+                    <a href="curtidas.html" aria-label="Abrir curtidas">
+                        <img src="./img/icons/heart-icon.png" alt="Icone de curtidas">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main class="corpo">
+        <h2 class="h2-titulo">Servi&ccedil;os pr&oacute;ximos a voc&ecirc;:</h2>
+
+        <section class="main-container-pai">
+            <div class="central">
+                <div id="lista-servicos" class="lista-servicos">
+                    <p class="mensagem-status">Carregando servicos...</p>
+                </div>
+
+                <div class="navegacao">
+                    <div class="pesquisa">
+                        <label for="pesquisa" class="hidden">Pesquisa</label>
+                        <input type="search" id="pesquisa" placeholder="Buscar servicos...">
+
+                        <img src="./img/icons/lupa-icon.png" alt="Lupa de pesquisa">
+                    </div>
+
+                    <div class="paginacao" id="paginacao">
+                        <button type="button" disabled>&lt;</button>
+                        <button type="button" class="ativo">1</button>
+                        <button type="button" disabled>&gt;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2 class="footer-h2">
+        Guia Floripa <br>
+        Servi&ccedil;os p&uacute;blicos de Florian&oacute;polis. <br>
+
+        &copy; 2026 Guia Floripa
+        </h2>
+    </footer>
+
+    <script src="./js/auth.js"></script>
+    <script src="./js/servicos.js"></script>
+</body>
+</html>

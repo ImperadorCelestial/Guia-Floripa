@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #cccccc;
+    color: #0b0b0b;
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* ------------------------------ HEADER ------------------------------ */
+
+
+.header-container-pai
+{
+    width: 100%;
+    height: 90px;
+    background-color: #D9D9D9;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.5);
+    display: flex;
+}
+
+.esquerda
+{
+    width: 50%;
+}
+.esquerda img
+{
+    width: 80px;
+    transform: translateY(4%);
+    align-self: flex-start;
+    margin-left: 5%;
+}
+
+.direita
+{
+    width: 50%;
+    display: flex;
+    justify-content: end;
+}
+.botao-usuario
+{
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    align-self: flex-end;
+    margin-right: 10%;
+    transform: translateY(-80%);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.direita img
+{
+    width: 35px;
+    height: 35px;
+}
+
+.conta 
+{
+    position: relative;
+}
+
+.box-sair 
+{
+    position: absolute;
+    top: 100%;
+    right: -14px;
+    display: none;
+    padding-top: 8px;
+    z-index: 10;
+}
+
+.conta:hover .box-sair,
+.conta:focus-within .box-sair 
+{
+    display: block;
+}
+
+.box-sair button 
+{
+    width: 74px;
+    height: 36px;
+    border: 3px solid #00329d;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #0b0b0b;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* ------------------------------ MAIN ------------------------------ */
+
+.area-conta 
+{
+    min-height: calc(100vh - 58px);
+    padding: 44px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.area-conta h1 
+{
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 88px;
+}
+
+.acao-admin 
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.botao-adicionar 
+{
+    width: 72px;
+    height: 72px;
+    border: 0;
+    border-radius: 7px;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+    position: relative;
+}
+
+.botao-adicionar span,
+.botao-adicionar::before 
+{
+    content: "";
+    position: absolute;
+    background: #000000;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.botao-adicionar::before 
+{
+    width: 46px;
+    height: 4px;
+}
+
+.botao-adicionar span 
+{
+    width: 4px;
+    height: 46px;
+}
+
+.botao-adicionar:hover,
+.botao-adicionar:focus-visible 
+{
+    outline: 3px solid #00329d;
+    outline-offset: 3px;
+}
+
+.acao-admin h2 
+{
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.painel-formulario 
+{
+    width: 100%;
+    max-width: 520px;
+    margin-top: 34px;
+}
+
+.form-servico 
+{
+    display: grid;
+    gap: 10px;
+}
+
+.form-servico label 
+{
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.form-servico input,
+.form-servico select,
+.form-servico textarea 
+{
+    width: 100%;
+    border: 3px solid #00329d;
+    border-radius: 8px;
+    padding: 10px;
+    background: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+}
+
+.form-servico select 
+{
+    cursor: pointer;
+}
+
+.form-servico select:disabled 
+{
+    cursor: not-allowed;
+    color: #555555;
+}
+
+.botao-adicionar:disabled 
+{
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.botao-salvar 
+{
+    justify-self: center;
+    min-width: 160px;
+    height: 44px;
+    border: 3px solid #00329d;
+    border-radius: 8px;
+    margin-top: 8px;
+    background: #215ad5;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.mensagem-area,
+.mensagem-admin 
+{
+    font-weight: 700;
+    text-align: center;
+}
+
+.mensagem-area 
+{
+    margin-top: 18px;
+    min-height: 24px;
+}
+
+.mensagem-admin 
+{
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    width: min(92vw, 420px);
+    padding: 14px 18px;
+    border: 3px solid #00329d;
+    border-radius: 8px;
+    background: #ffffff;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 20;
+}
+
+.mensagem-admin.visivel 
+{
+    opacity: 1;
+}
+
+
+/* ------------------------------ FOOTER ------------------------------ */
+
+.footer
+{
+    width: 100%;
+    height: 80px;
+    border-top: #00329D solid 3px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.footer-h2
+{
+   font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal; 
+  font-size: 14px;
+}
+
+
+
+
+
+
+
+@media (min-width: 768px) {
+    
+}
+
+@media (min-width: 768px)
+{
+    /* ------------------------------ HEADER ------------------------------ */
+
+    .header-container-pai
+    {
+        height: 100px;
+    }
+    .esquerda img
+    {
+        width: 100px;
+        transform: translateY(0%);
+        align-self: flex-start;
+        margin-left: 5%;
+    }
+
+    .direita img
+    {
+        width: 40px;
+        height: 40px;
+    }
+
+
+    /* ------------------------------ MAIN ------------------------------ */
+
+    .area-conta h1 {
+        font-size: 20px;
+    }
+
+    .botao-adicionar {
+        width: 92px;
+        height: 92px;
+    }
+}
+
+@media (min-width: 1280px) and (min-height: 800px)
+{
+       
+    /* ------------------------------ HEADER ------------------------------ */
+
+    .header-container-pai
+    {
+        height: 90px;
+    }
+    .esquerda img
+    {
+        width: 90px;
+        transform: translateY(0%);
+        align-self: flex-start;
+        margin-left: 5%;
+    }
+
+    .direita img
+    {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+@media (min-width: 1600px)
+{
+    .header-container-pai
+    {
+        height: 90px;
+    }
+    .esquerda img
+    {
+        transform: translateY(-6%);
+    }
+}

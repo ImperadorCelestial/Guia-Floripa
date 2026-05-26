@@ -1,0 +1,299 @@
+/* ------------------------------ CONFIGURAÇÕES GERAIS ------------------------------ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body
+{
+  background: #CCCCCC;
+}
+
+/* ------------------------------ FONTE ------------------------------ */
+
+.poppins-semibold 
+{
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* ------------------------------ HEADER ------------------------------ */
+
+.header-container-pai
+{
+    width: 100%;
+    height: 90px;
+    background-color: #D9D9D9;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.5);
+    display: flex;
+}
+
+.esquerda
+{
+    width: 50%;
+}
+.esquerda img
+{
+    width: 80px;
+    transform: translateY(4%);
+    align-self: flex-start;
+    margin-left: 5%;
+}
+
+.direita
+{
+    width: 50%;
+    display: flex;
+    justify-content: end;
+}
+.botao-usuario
+{
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    align-self: flex-end;
+    margin-right: 10%;
+    transform: translateY(-80%);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.direita img
+{
+    width: 35px;
+    height: 35px;
+}
+
+.conta
+{
+    position: relative;
+}
+
+.box-sair
+{
+    position: absolute;
+    top: 100%;
+    right: -14px;
+    display: none;
+    padding-top: 8px;
+    z-index: 10;
+}
+
+.conta:hover .box-sair,
+.conta:focus-within .box-sair
+{
+    display: block;
+}
+
+.box-sair button
+{
+    width: 74px;
+    height: 36px;
+    border: 3px solid #00329D;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #0b0b0b;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.mensagem-admin
+{
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    width: min(92vw, 420px);
+    padding: 14px 18px;
+    border: 3px solid #00329D;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #0b0b0b;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 20;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+}
+
+.mensagem-admin.visivel
+{
+    opacity: 1;
+}
+
+/* ------------------------------ MAIN ------------------------------ */
+
+.corpo
+{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.imagem-servico
+{
+    width: 100%;
+    max-width: 200px;
+
+    border-radius: 10px;
+}
+
+.info
+{
+    width: 100%;
+    max-width: 400px;
+
+    background: #CCCCCC;
+    border: #00329D solid 3px;
+    border-radius: 20px;
+
+    padding: 20px;
+    gap: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.info p
+{
+    overflow-wrap: anywhere;
+}
+
+.titulo-servico
+{
+    overflow-wrap: anywhere;
+}
+
+.curtida
+{
+    width: 48px;
+}
+
+.botao-curtida
+{
+    width: 58px;
+    height: 58px;
+    border: 3px solid #00329D;
+    border-radius: 8px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.botao-curtida:disabled
+{
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.botao-curtida:focus-visible
+{
+    outline: 3px solid #215AD5;
+    outline-offset: 3px;
+}
+
+.mensagem-curtida
+{
+    min-height: 22px;
+}
+
+
+/* ------------------------------ FOOTER ------------------------------ */
+
+.footer
+{
+    width: 100%;
+    height: 80px;
+    border-top: #00329D solid 3px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.footer-h2
+{
+   font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal; 
+  font-size: 14px;
+}
+
+
+@media (min-width: 768px)
+{
+    /* ------------------------------ HEADER ------------------------------ */
+
+    .header-container-pai
+    {
+        height: 100px;
+    }
+    .esquerda img
+    {
+        width: 100px;
+        transform: translateY(0%);
+        align-self: flex-start;
+        margin-left: 5%;
+    }
+
+    .direita img
+    {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+
+@media (min-width: 1280px) and (min-height: 800px)
+{
+       
+    /* ------------------------------ HEADER ------------------------------ */
+
+    .header-container-pai
+    {
+        height: 90px;
+    }
+    .esquerda img
+    {
+        width: 90px;
+        transform: translateY(0%);
+        align-self: flex-start;
+        margin-left: 5%;
+    }
+
+    .direita img
+    {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+
+@media (min-width: 1600px)
+{
+    .header-container-pai
+    {
+        height: 90px;
+    }
+    .esquerda img
+    {
+        transform: translateY(-6%);
+    }
+}

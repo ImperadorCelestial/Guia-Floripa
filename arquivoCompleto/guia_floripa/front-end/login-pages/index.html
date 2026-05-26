@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Floripa - Login</title>
+
+    <link rel="stylesheet" href="../css/login-pages/login.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="corpo">
+        <section class="superior">
+            <img src="../img/logo-prefeitura.png" alt="Logo Prefeitura de Florianopolis" class="prefeitura-logo">
+
+            <img src="../img/guia-floripa.png" alt="Logo do site Guia Floripa" class="guia-logo">
+
+            <h3>Encontre servicos publicos de Florianopolis com facilidade.</h3>
+        </section>
+
+        <section class="inferior">
+            <form class="box" id="form-login">
+                <h1>LOGIN</h1>
+
+                <label for="email" id="email-label">Insira o e-mail</label>
+                <input type="email" id="email" required>
+
+                <label for="senha" id="senha-label">Insira a senha</label>
+                <input type="password" id="senha" required>
+                <a href="recuperarSenha.html" class="senha">Esqueceu sua senha?</a>
+
+                <button type="submit" id="entrar-btn">Entrar</button>
+
+                <p>Ainda nao tem uma conta?<br>
+                    <a href="cadastro.html" class="a">Cadastrar-se</a>
+                </p>
+
+                <p class="mensagem-form" id="mensagem-login" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="../js/auth.js"></script>
+    <script src="../js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Floripa - Cadastro</title>
+
+    <link rel="stylesheet" href="../css/login-pages/cadastro.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="corpo">
+        <section class="superior">
+            <img src="../img/logo-prefeitura.png" alt="Logo Prefeitura de Florianopolis" class="prefeitura-logo">
+
+            <img src="../img/guia-floripa.png" alt="Logo do site Guia Floripa" class="guia-logo">
+        </section>
+
+        <section class="inferior">
+            <form class="box" id="form-cadastro">
+                <h1>CADASTRE-SE</h1>
+
+                <label for="nome" id="nome-label">Insira o seu nome</label>
+                <input type="text" id="nome" required>
+
+                <label for="email" id="email-label">Insira seu e-mail</label>
+                <input type="email" id="email" required>
+
+                <label for="senha" id="senha-label">Insira sua senha</label>
+                <input type="password" id="senha" required minlength="6">
+
+                <label for="confirmar-senha" id="confirmar-senha-label">Confirme sua senha</label>
+                <input type="password" id="confirmar-senha" required minlength="6">
+
+                <button type="submit" id="entrar-btn">Cadastrar-se</button>
+
+                <p class="mensagem-form" id="mensagem-cadastro" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="../js/auth.js"></script>
+    <script src="../js/cadastro.js"></script>
+</body>
+</html>
